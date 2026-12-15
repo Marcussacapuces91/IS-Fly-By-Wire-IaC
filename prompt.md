@@ -143,9 +143,9 @@ Proposer :
 - des diagrammes logiques décrits textuellement ;
 - une représentation mathématique de la boucle :
 
-$Erreur(t) = SI_théorique(t) - SI_réel(t)$
+    $Erreur(t) = SI_{théorique}(t) - SI_{réel}(t)$
 
-`Action = Contrôleur(Erreur)`
+    $Action = Contrôleur(Erreur)$
 
 ainsi qu'une réflexion sur :
 
