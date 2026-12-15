@@ -11,9 +11,7 @@ L'objectif est de construire une théorie du pilotage des systèmes d'informatio
 2. Fly-By-Wire aéronautique
 3. Infrastructure as Code (IaC)
 
----------------------
-CONTEXTE DU SUJET
----------------------
+# Contexte du sujet
 
 L'hypothèse principale est la suivante :
 
@@ -42,9 +40,7 @@ Par analogie :
 - des règles de gouvernance empêchent les états dangereux ;
 - ces règles constituent le domaine de vol numérique du système d'information.
 
----------------------
-CONTRIBUTION ORIGINALE
----------------------
+# Contribution originale
 
 Le concept central du modèle est :
 
@@ -66,9 +62,7 @@ Il doit également empêcher toute évolution conduisant le système en dehors d
 
 Cette notion doit être formalisée comme le principal apport théorique de l'approche.
 
----------------------
-TRAVAIL ATTENDU
----------------------
+# Travail attendu
 
 Produire un document complet de niveau universitaire comprenant :
 
@@ -90,9 +84,7 @@ Produire un document complet de niveau universitaire comprenant :
 16. Perspectives
 17. Conclusion
 
----------------------
-EXIGENCES SCIENTIFIQUES
----------------------
+# Exigences scientifiques
 
 Le document doit :
 
@@ -101,16 +93,16 @@ Le document doit :
 - être cohérent méthodologiquement ;
 - distinguer les notions établies et les propositions originales ;
 - s'appuyer sur les disciplines suivantes :
-  - théorie de l'asservissement ;
-  - cybernétique ;
-  - théorie générale des systèmes ;
-  - architecture d'entreprise ;
-  - DevOps ;
-  - GitOps ;
-  - Infrastructure as Code ;
-  - Policy as Code ;
-  - Compliance as Code ;
-  - Digital Twins.
+    - théorie de l'asservissement ;
+    - cybernétique ;
+    - théorie générale des systèmes ;
+    - architecture d'entreprise ;
+    - DevOps ;
+    - GitOps ;
+    - Infrastructure as Code ;
+    - Policy as Code ;
+    - Compliance as Code ;
+    - Digital Twins.
 
 Le texte doit identifier clairement :
 
@@ -118,9 +110,7 @@ Le texte doit identifier clairement :
 - ce qui est une extrapolation ;
 - ce qui constitue la contribution originale d'IS-Fly-By-Wire.
 
----------------------
-CAS D'USAGE À DÉVELOPPER
----------------------
+# Cas d'usage à développer
 
 Développer plusieurs cas d'application complets :
 
@@ -144,9 +134,7 @@ Pour chaque cas :
 - bénéfices ;
 - limites.
 
----------------------
-FORMALISATION
----------------------
+# Formalisation
 
 Proposer :
 
@@ -155,9 +143,9 @@ Proposer :
 - des diagrammes logiques décrits textuellement ;
 - une représentation mathématique de la boucle :
 
-Erreur(t) = SI_théorique(t) - SI_réel(t)
+$Erreur(t) = SI_théorique(t) - SI_réel(t)$
 
-Action = Contrôleur(Erreur)
+`Action = Contrôleur(Erreur)`
 
 ainsi qu'une réflexion sur :
 
@@ -167,9 +155,7 @@ ainsi qu'une réflexion sur :
 - les perturbations ;
 - la résilience.
 
----------------------
-OBJECTIF FINAL
----------------------
+# Objectif final
 
 Le résultat doit être suffisamment approfondi pour constituer :
 
